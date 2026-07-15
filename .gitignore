@@ -1,0 +1,26 @@
+# -----------------------------
+# Secrets and Credentials
+# -----------------------------
+.env
+kunci.json
+
+# -----------------------------
+# Playwright Browser Data
+# -----------------------------
+rocky_user_data/
+
+# -----------------------------
+# Python Virtual Environments
+# -----------------------------
+.venv/
+venv/
+env/
+
+# -----------------------------
+# Python Cache and Bytecode
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
